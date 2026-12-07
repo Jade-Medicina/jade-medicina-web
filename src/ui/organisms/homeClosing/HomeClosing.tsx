@@ -51,14 +51,17 @@ const Agreements = styled.div`
   }
 `;
 
+// Cuadrícula de 2 columnas: los logos tienen proporciones distintas, así que se
+// limitan por alto y por ancho para que todos se vean de un tamaño parecido.
 const Logos = styled.div`
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: center;
-  gap: 1.5rem;
+  justify-items: center;
+  gap: 1.1rem 1.5rem;
   margin-bottom: .9rem;
 
-  img { height: 42px; width: auto; }
+  img { width: auto; height: auto; max-width: 100%; max-height: 44px; }
 `;
 
 const Note = styled.p`

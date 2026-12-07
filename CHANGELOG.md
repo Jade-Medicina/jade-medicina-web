@@ -4,6 +4,11 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 
 ## [Sin publicar]
 
+## [1.1.1] - 2026-12-07
+
+### Agregado
+- Favicon e íconos del sitio (`favicon.ico`, `icon.png` y `apple-icon.png`) con el isotipo turquesa del manual de marca.
+
 ## [1.1.0] - 2026-12-07
 
 ### Agregado

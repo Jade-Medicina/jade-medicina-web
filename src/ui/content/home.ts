@@ -42,7 +42,7 @@ export const HOME = {
   benefits: [
     { icon: "shield", lines: ["Atención integral", "y especializada"] },
     { icon: "people", lines: ["Especialistas y fisioterapia", "en un solo lugar"] },
-    { icon: "handshake", lines: ["Convenios con", "Coomeva y Previred"] },
+    { icon: "handshake", lines: ["Convenios con", "cuatro entidades de salud"] },
     { icon: "heart", lines: ["Acompañamiento en cada", "etapa de tu proceso"] },
   ] satisfies { icon: IconName; lines: [string, string] }[],
   closing: {
@@ -57,7 +57,7 @@ export const HOME = {
       id: "convenios",
       title: "Convenios",
       text: "Si estás afiliado, trae la orden médica y la autorización de tu entidad.",
-      logos: [LOGOS.coomeva, LOGOS.previred],
+      logos: [LOGOS.coomeva, LOGOS.previred, LOGOS.colmedica, LOGOS.colsanitas],
       note: "Jade cuenta con certificación de habilitación de la Secretaría de Salud.",
     },
     contact: {

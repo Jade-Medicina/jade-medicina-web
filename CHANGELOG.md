@@ -4,6 +4,15 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 
 ## [Sin publicar]
 
+## [1.1.0] - 2026-12-07
+
+### Agregado
+- Convenios con Colmédica y Colsanitas Medisanitas: sus logos en la sección Convenios de Inicio.
+
+### Cambiado
+- Los logos de convenios se muestran en una cuadrícula de 2 columnas.
+- Franja de beneficios de Inicio: "Convenios con cuatro entidades de salud".
+
 ## [1.0.0] - 2026-11-15
 
 ### Agregado

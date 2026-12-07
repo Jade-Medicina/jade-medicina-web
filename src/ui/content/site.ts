@@ -92,5 +92,7 @@ export const LOGOS = {
   },
   coomeva: { src: "/images/logo-coomeva-mp.png", alt: "Coomeva Medicina Prepagada", width: 556, height: 122 },
   previred: { src: "/images/logo-previred.png", alt: "Previred", width: 962, height: 359 },
+  colmedica: { src: "/images/logo-colmedica.png", alt: "Colmédica", width: 854, height: 336 },
+  colsanitas: { src: "/images/logo-colsanitas.png", alt: "Colsanitas Medisanitas", width: 727, height: 213 },
   ortomec: { src: "/images/logo-ortomec.png", alt: "ORTOMEC", width: 180, height: 79 },
 } as const;
